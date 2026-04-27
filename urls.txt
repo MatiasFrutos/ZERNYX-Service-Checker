@@ -1,0 +1,12 @@
+# ZERNYX Service Checker
+# Agregá una URL por línea.
+# Las líneas que empiezan con # se ignoran.
+#
+# Ejemplos:
+# https://miempresa.com
+# https://api.miempresa.com/health
+# https://sistema-cliente.com/login
+
+https://google.com
+https://github.com
+https://example.com
